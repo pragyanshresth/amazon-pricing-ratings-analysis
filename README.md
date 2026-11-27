@@ -1,4 +1,5 @@
 # Amazon India Product Pricing, Discount and Ratings Analysis
+https://pragyanshresth.github.io/amazon-pricing-ratings-analysis/dashboard.html
 ![Discount vs rating](charts/03_discount_vs_rating.png)
 ![Subcategory discounts](charts/02_subcategory_discount.png)
 
