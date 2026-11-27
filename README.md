@@ -1,4 +1,6 @@
 # Amazon India Product Pricing, Discount and Ratings Analysis
+![Discount vs rating](charts/03_discount_vs_rating.png)
+![Subcategory discounts](charts/02_subcategory_discount.png)
 
 **Question:** Which products and categories discount hardest, and does deep discounting go with better or worse customer ratings?
 
