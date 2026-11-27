@@ -1,0 +1,33 @@
+{
+ "cleaning": {
+  "raw_rows": 1465,
+  "duplicate_products_removed": 114,
+  "bad_rating_values": 1,
+  "missing_rating_count": 2,
+  "clean_rows": 1348
+ },
+ "median_price": 899.0,
+ "avg_discount": 46.7,
+ "avg_rating": 4.09,
+ "spearman_discount_rating": -0.15,
+ "spearman_discount_reviews": -0.13,
+ "rating_range": [
+  2.0,
+  5.0
+ ],
+ "share_rating_4plus": 74.9,
+ "value_share_by_category": {
+  "Electronics": 82.1,
+  "Home & Kitchen": 9.1,
+  "Computers & Accessories": 8.6,
+  "Office Products": 0.1,
+  "Musical Instruments": 0.1,
+  "Car & Motorbike": 0.0,
+  "Health & Personal Care": 0.0,
+  "Home Improvement": 0.0,
+  "Toys & Games": 0.0
+ },
+ "top5_products_share_of_reviews": 8.4,
+ "top10pct_share_of_reviews": 61.3,
+ "low_rated_high_review": 32
+}
